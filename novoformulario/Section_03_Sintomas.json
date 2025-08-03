@@ -1,0 +1,286 @@
+{
+  "section_number": 3,
+  "section_title": "SINTOMAS",
+  "section_subtitle": "Sintomas visuais, urinários, hidratação e características físicas",
+  "form_author": "DANIELA YOSHIDA",
+  "total_sections": 18,
+  "extraction_metadata": {
+    "extraction_timestamp": "2025-08-01T09:39:30.000Z",
+    "extraction_method": "manual_parsing_edit_mode",
+    "url": "https://docs.google.com/forms/d/1Z81b9wW68vRbf4xFzTX740lyL3dRDRQPk5Ih9sFquFE/edit",
+    "total_fields": 13,
+    "required_fields": 12,
+    "optional_fields": 1
+  },
+  "section_description": "Seção abrangente focada em sintomas visuais, análise de urina, hidratação, sinais de desidratação, características de cabelos/pele/unhas e sintomas hormonais.",
+  "fields": [
+    {
+      "field_order": 1,
+      "field_type": "radio",
+      "label": "SENTE CEFALÉIA (DORES DE CABEÇA)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 2,
+      "field_type": "radio",
+      "label": "SINTOMAS",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "PERTO",
+        "LONGE",
+        "AMBOS",
+        "NENHUM",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 3,
+      "field_type": "radio",
+      "label": "SINTOMAS ESPECÍFICOS PARA SÍNDROME DE NEVE VISUAL",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 4,
+      "field_type": "text",
+      "label": "Paciente fecha um dos olhos para enxergar melhor? Se sim, qual dos olhos?",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 0,
+        "max_length": 100
+      }
+    },
+    {
+      "field_order": 5,
+      "field_type": "grid_multiple_choice",
+      "label": "URINA (Escolha sim ou não)",
+      "placeholder": null,
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "grid",
+        "required_selection": true
+      },
+      "grid_options": {
+        "rows": [
+          "Amarelo escuro",
+          "Amarelo claro",
+          "Transparente",
+          "Com espuma"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      }
+    },
+    {
+      "field_order": 6,
+      "field_type": "checkbox",
+      "label": "Selecione cada item abaixo se ingere com frequência os alimentos que ajudam os rins",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "Água",
+        "Melancia",
+        "Cranberry",
+        "Limão",
+        "Aipo",
+        "Salsa",
+        "Gengibre",
+        "Cúrcuma"
+      ],
+      "description": null,
+      "validation": {
+        "type": "checkbox",
+        "min_selections": 0
+      }
+    },
+    {
+      "field_order": 7,
+      "field_type": "checkbox",
+      "label": "Marque os alimentos abaixo que costuma comer com frequência - Ajudam a Desbloquear o chacra cardíaco (VC17)",
+      "placeholder": null,
+      "required": false,
+      "options": [
+        "Vegetais verdes",
+        "Chá verde",
+        "Kiwi",
+        "Maçã verde",
+        "Brócolis",
+        "Espinafre",
+        "Abacate"
+      ],
+      "description": null,
+      "validation": {
+        "type": "checkbox",
+        "min_selections": 0
+      }
+    },
+    {
+      "field_order": 8,
+      "field_type": "grid_multiple_choice",
+      "label": "INGESTÃO DE ÁGUA (Escolha sim ou não)",
+      "placeholder": null,
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "grid",
+        "required_selection": true
+      },
+      "grid_options": {
+        "rows": [
+          "Bebe 2 litros de água por dia",
+          "Sente a boca seca",
+          "Bebe água e tem vontade de ir no banheiro em seguida"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      }
+    },
+    {
+      "field_order": 9,
+      "field_type": "grid_multiple_choice",
+      "label": "SINAIS DE DESIDRATAÇÃO (Escolha sim ou não)",
+      "placeholder": null,
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "grid",
+        "required_selection": true
+      },
+      "grid_options": {
+        "rows": [
+          "Lábios rachados",
+          "Urina escura",
+          "Intestino preso (constipação)",
+          "Cansaço",
+          "Boca seca",
+          "Pele descamando",
+          "Pés rachados",
+          "Cutículas levantando pele"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      }
+    },
+    {
+      "field_order": 10,
+      "field_type": "grid_multiple_choice",
+      "label": "CABELOS, PELE E UNHAS (Escolha sim ou não)",
+      "placeholder": null,
+      "required": false,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "grid",
+        "required_selection": false
+      },
+      "grid_options": {
+        "rows": [
+          "Queda de cabelos em excesso?",
+          "Cabelos secos?",
+          "Cabelos oleosos?",
+          "Manchas na pele",
+          "Alergias na pele",
+          "Unhas Quebram com facilidade",
+          "Pontos brancos na unha",
+          "Pontos escuros na unha",
+          "Manchas amarelas na unha"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      }
+    },
+    {
+      "field_order": 11,
+      "field_type": "textarea",
+      "label": "SINTOMAS PARA HORMÔNIO T4 LIVRE ALTO - HIPERTIREOIDISMO",
+      "placeholder": "Texto de resposta longa",
+      "required": false,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 500
+      }
+    },
+    {
+      "field_order": 12,
+      "field_type": "textarea",
+      "label": "SINTOMAS PARA HIPOTIREOIDISMO - pode ser uma das causas do fósforo elevado, insuficiência renal, Excesso de vitamina D, Cetoacidose diabética",
+      "placeholder": "Texto de resposta longa",
+      "required": false,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 500
+      }
+    }
+  ],
+  "section_summary": {
+    "focus": "Comprehensive symptom assessment including visual symptoms, urinary analysis, hydration status, dehydration signs, hair/skin/nail characteristics, and hormonal symptoms",
+    "field_types_distribution": {
+      "text": 1,
+      "textarea": 2,
+      "radio": 3,
+      "checkbox": 2,
+      "grid_multiple_choice": 4
+    },
+    "required_vs_optional": {
+      "required": 9,
+      "optional": 3
+    },
+    "categories": {
+      "visual_symptoms": ["SENTE CEFALÉIA (DORES DE CABEÇA)", "SINTOMAS", "SINTOMAS ESPECÍFICOS PARA SÍNDROME DE NEVE VISUAL", "Paciente fecha um dos olhos para enxergar melhor? Se sim, qual dos olhos?"],
+      "urinary_analysis": ["URINA (Escolha sim ou não)"],
+      "hydration": ["INGESTÃO DE ÁGUA (Escolha sim ou não)", "SINAIS DE DESIDRATAÇÃO (Escolha sim ou não)"],
+      "nutrition": ["Selecione cada item abaixo se ingere com frequência os alimentos que ajudam os rins", "Marque os alimentos abaixo que costuma comer com frequência - Ajudam a Desbloquear o chacra cardíaco (VC17)"],
+      "physical_characteristics": ["CABELOS, PELE E UNHAS (Escolha sim ou não)"],
+      "hormonal_symptoms": ["SINTOMAS PARA HORMÔNIO T4 LIVRE ALTO - HIPERTIREOIDISMO", "SINTOMAS PARA HIPOTIREOIDISMO - pode ser uma das causas do fósforo elevado, insuficiência renal, Excesso de vitamina D, Cetoacidose diabética"]
+    }
+  }
+}

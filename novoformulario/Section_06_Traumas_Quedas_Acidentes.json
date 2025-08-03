@@ -1,0 +1,87 @@
+{
+  "section_info": {
+    "section_number": 6,
+    "total_sections": 18,
+    "title": "TRAUMAS, QUEDAS E ACIDENTES",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "TRAUMATISMO CRANIOENCEFÁLICO (ACIDENTE EM QUE BATEU A CABEÇA ALGUMA VEZ)",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Não lembro"
+      ],
+      "placeholder": "",
+      "description": "Histórico de traumatismo cranioencefálico",
+      "category": "head_trauma"
+    },
+    {
+      "field_number": 2,
+      "label": "TRAUMA OCULAR",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Histórico de trauma nos olhos",
+      "category": "eye_trauma"
+    },
+    {
+      "field_number": 3,
+      "label": "TRAUMAS E ACIDENTES: Alguma vez caiu do berço ou aconteceu algum acidente onde caiu e bateu a cabeça? relate o acontecido com o maior detalhe que puder.",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Descreva detalhadamente qualquer acidente ou queda que tenha ocorrido",
+      "category": "accident_details"
+    },
+    {
+      "field_number": 4,
+      "label": "VOCÊ SE CONSIDERA UMA PESSOA DECIDIDA?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Às vezes"
+      ],
+      "placeholder": "",
+      "description": "Autoavaliação sobre capacidade de decisão",
+      "category": "personality_assessment"
+    },
+    {
+      "field_number": 5,
+      "label": "QUANDO FEZ O ÚLTIMO EXAME DE SANGUE",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Data do último exame de sangue realizado",
+      "category": "medical_history"
+    }
+  ],
+  "field_count": 5,
+  "required_fields": 5,
+  "optional_fields": 0,
+  "field_types": {
+    "text": 1,
+    "textarea": 1,
+    "radio": 3
+  },
+  "categories": {
+    "head_trauma": 1,
+    "eye_trauma": 1,
+    "accident_details": 1,
+    "personality_assessment": 1,
+    "medical_history": 1
+  }
+}

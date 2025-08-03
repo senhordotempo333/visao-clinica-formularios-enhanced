@@ -1,0 +1,183 @@
+{
+  "section_info": {
+    "section_number": 5,
+    "total_sections": 18,
+    "title": "PREFERÊNCIAS E DIAGNÓSTICOS ANTERIORES",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "GERALMENTE TOMA BANHO COM ÁGUA EM TEMPERATURA",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Fria",
+        "Morna", 
+        "Quente"
+      ],
+      "placeholder": "",
+      "description": "",
+      "category": "preferences"
+    },
+    {
+      "field_number": 2,
+      "label": "GERALMENTE TOMA ÁGUA EM TEMPERATURA",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Fria",
+        "Natural",
+        "Morna"
+      ],
+      "placeholder": "",
+      "description": "",
+      "category": "preferences"
+    },
+    {
+      "field_number": 3,
+      "label": "GERALMENTE DORME COM AR CONDICIONADO OU VENTILADOR LIGADO",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Às vezes"
+      ],
+      "placeholder": "",
+      "description": "",
+      "category": "preferences"
+    },
+    {
+      "field_number": 4,
+      "label": "SONO DO PACIENTE - Problemas para dormir à noite? Média de horas de sono todos os dias?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Descreva problemas de sono e média de horas dormidas",
+      "category": "sleep_patterns"
+    },
+    {
+      "field_number": 5,
+      "label": "DIAGNÓSTICO DE TDAH",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Em investigação"
+      ],
+      "placeholder": "",
+      "description": "",
+      "category": "clinical_diagnosis"
+    },
+    {
+      "field_number": 6,
+      "label": "DIAGNÓSTICO DE DISLEXIA",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não", 
+        "Em investigação"
+      ],
+      "placeholder": "",
+      "description": "",
+      "category": "clinical_diagnosis"
+    },
+    {
+      "field_number": 7,
+      "label": "DIAGNÓSTICO DE ALTAS HABILIDADES",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Em investigação"
+      ],
+      "placeholder": "",
+      "description": "",
+      "category": "clinical_diagnosis"
+    },
+    {
+      "field_number": 8,
+      "label": "DIAGNÓSTICO DE TEA",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Em investigação"
+      ],
+      "placeholder": "",
+      "description": "Transtorno do Espectro Autista",
+      "category": "clinical_diagnosis"
+    },
+    {
+      "field_number": 9,
+      "label": "OUTRO DIAGNÓSTICO",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Especifique outros diagnósticos se houver",
+      "category": "clinical_diagnosis"
+    },
+    {
+      "field_number": 10,
+      "label": "DESENVOLVIMENTO MOTOR - Paciente rastejou com quanto tempo",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Idade em que o paciente começou a rastejar",
+      "category": "motor_development"
+    },
+    {
+      "field_number": 11,
+      "label": "Paciente engatinhou com quanto tempo?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Idade em que o paciente começou a engatinhar",
+      "category": "motor_development"
+    },
+    {
+      "field_number": 12,
+      "label": "Paciente andou com quanto tempo?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Idade em que o paciente começou a andar",
+      "category": "motor_development"
+    },
+    {
+      "field_number": 13,
+      "label": "Como é a coordenação motora?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Descreva a coordenação motora atual do paciente",
+      "category": "motor_development"
+    }
+  ],
+  "field_count": 13,
+  "required_fields": 13,
+  "optional_fields": 0,
+  "field_types": {
+    "text": 4,
+    "textarea": 2,
+    "radio": 7
+  },
+  "categories": {
+    "preferences": 3,
+    "sleep_patterns": 1,
+    "clinical_diagnosis": 5,
+    "motor_development": 4
+  }
+}

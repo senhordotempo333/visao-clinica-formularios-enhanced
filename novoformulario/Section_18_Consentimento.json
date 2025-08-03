@@ -1,0 +1,92 @@
+{
+  "section_info": {
+    "section_number": 18,
+    "total_sections": 18,
+    "title": "CONSENTIMENTO",
+    "subtitle": "",
+    "description": "Seção final com termos de consentimento e finalização do formulário"
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "TERMO DE CONSENTIMENTO LIVRE E ESCLARECIDO",
+      "field_type": "checkbox",
+      "required": true,
+      "options": [
+        "Li e concordo com os termos de consentimento",
+        "Autorizo o uso das informações fornecidas para fins de avaliação optométrica",
+        "Estou ciente de que posso retirar meu consentimento a qualquer momento",
+        "Concordo com o tratamento dos meus dados pessoais conforme a LGPD"
+      ],
+      "placeholder": "",
+      "description": "Consentimento para uso das informações fornecidas no questionário",
+      "category": "consent"
+    },
+    {
+      "field_number": 2,
+      "label": "AUTORIZAÇÃO PARA CONTATO",
+      "field_type": "checkbox",
+      "required": true,
+      "options": [
+        "Autorizo contato por telefone",
+        "Autorizo contato por email",
+        "Autorizo contato por WhatsApp",
+        "Autorizo envio de lembretes de consulta"
+      ],
+      "placeholder": "",
+      "description": "Autorização para diferentes formas de contato",
+      "category": "contact_authorization"
+    },
+    {
+      "field_number": 3,
+      "label": "DATA DE PREENCHIMENTO",
+      "field_type": "date",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Data em que o questionário foi preenchido",
+      "category": "form_completion"
+    },
+    {
+      "field_number": 4,
+      "label": "ASSINATURA DIGITAL OU NOME COMPLETO",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Assinatura digital ou nome completo do responsável pelo preenchimento",
+      "category": "signature"
+    },
+    {
+      "field_number": 5,
+      "label": "OBSERVAÇÕES FINAIS",
+      "field_type": "textarea",
+      "required": false,
+      "options": [],
+      "placeholder": "",
+      "description": "Observações adicionais ou comentários finais",
+      "category": "final_comments"
+    }
+  ],
+  "field_count": 5,
+  "required_fields": 4,
+  "optional_fields": 1,
+  "field_types": {
+    "checkbox": 2,
+    "date": 1,
+    "text": 1,
+    "textarea": 1
+  },
+  "categories": {
+    "consent": 1,
+    "contact_authorization": 1,
+    "form_completion": 1,
+    "signature": 1,
+    "final_comments": 1
+  },
+  "form_completion": {
+    "final_section": true,
+    "total_form_sections": 18,
+    "form_submission_ready": true
+  }
+}

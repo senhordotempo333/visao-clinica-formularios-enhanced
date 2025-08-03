@@ -1,0 +1,177 @@
+{
+  "section_number": 13,
+  "section_title": "OUTROS SINTOMAS",
+  "section_subtitle": "Triagem visual, dislexia e processamento visual",
+  "form_author": "DANIELA YOSHIDA",
+  "total_sections": 18,
+  "extraction_metadata": {
+    "extraction_timestamp": "2025-08-01T09:42:30.000Z",
+    "extraction_method": "manual_parsing_edit_mode",
+    "url": "https://docs.google.com/forms/d/1Z81b9wW68vRbf4xFzTX740lyL3dRDRQPk5Ih9sFquFE/edit",
+    "total_fields": 5,
+    "required_fields": 4,
+    "optional_fields": 1
+  },
+  "section_description": "Seção crítica contendo triagem de sintomas de alterações no processamento visual (30 questões) e triagem de dislexia (15 questões), além de informações sobre vitamina B6, desfralde e uso de telas.",
+  "fields": [
+    {
+      "field_order": 1,
+      "field_type": "checkbox",
+      "label": "Paciente apresenta sintomas de excesso de VITAMINA B6 (Assinale as opções que se identifica)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "Formigamento nas mãos e pés",
+        "Dormência nas extremidades",
+        "Dificuldade de coordenação",
+        "Problemas de equilíbrio",
+        "Sensibilidade à luz",
+        "Náuseas",
+        "Dores de cabeça",
+        "Irritabilidade",
+        "Confusão mental",
+        "Problemas de memória"
+      ],
+      "description": null,
+      "validation": {
+        "type": "checkbox",
+        "min_selections": 0
+      }
+    },
+    {
+      "field_order": 2,
+      "field_type": "textarea",
+      "label": "DESFRALDE - Como ocorreu o desfralde? Qual era a idade do paciente?",
+      "placeholder": "Texto de resposta longa",
+      "required": false,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 300
+      }
+    },
+    {
+      "field_order": 3,
+      "field_type": "textarea",
+      "label": "TELAS - Média de tempo diário de televisão, celular, tablet, computador",
+      "placeholder": "Texto de resposta longa",
+      "required": false,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 300
+      }
+    },
+    {
+      "field_order": 4,
+      "field_type": "grid_multiple_choice",
+      "label": "TRIAGEM DE SINTOMAS DE ALTERAÇÕES NO PROCESSAMENTO VISUAL (PARA PACIENTES ALFABETIZADOS) - Pode ser utilizado por pais, professores e profissionais de saúde. Sintomas para avaliar a necessidade de avaliação do processamento visual: (Escolha SIM OU NÃO)",
+      "placeholder": null,
+      "required": true,
+      "options": [],
+      "description": "Triagem crítica para identificação de problemas de processamento visual",
+      "validation": {
+        "type": "grid",
+        "required_selection": true
+      },
+      "grid_options": {
+        "rows": [
+          "1. Visão embaçada/borrada para perto",
+          "2. Visão duplicada (diplopia)",
+          "3. Dores de cabeça com atividades de perto",
+          "4. As palavras/letras se misturam durante a leitura",
+          "5. Lacrimejo, queimação ou coceira nos olhos",
+          "6. Sonolência durante a leitura/tarefas escolares",
+          "7. Enverga pior no fim do dia",
+          "8. Salta/repete linhas durante a leitura",
+          "9. Enjoo/náuseas com atividades de perto",
+          "10. Gira a cabeça/fecha um olho durante a leitura",
+          "11. Dificuldade para copiar da lousa",
+          "12. Evita leitura/atividades de visão de perto",
+          "13. Perde/omite palavras durante a leitura",
+          "14. Escreve de forma desnivelada (subindo/descendo)",
+          "15. Escreve desalinhado dígitos /colunas de números para contas matemáticas",
+          "16. Baixa compreensão do que lé",
+          "17. Baixo desempenho/dificuldade nos esportes",
+          "18. Segura o material de leitura muito próximo aos olhos",
+          "19. Dificuldade em manter atenção durante a leitura",
+          "20. Dificuldade em completar tarefas em tempo adequado",
+          "21. Diz que 'não consigo' antes de tentar",
+          "22. Evita esportes/Jogos",
+          "23. Coordenação olho-mão ruim (caligrafia escrita ruim)",
+          "24. Dificuldade em perceber/Julgar distâncias",
+          "25. É desajeitado(a), derruba ou esbarra nas coisas",
+          "26. Não usa seu tempo de maneira adequada",
+          "27. Não realiza trocos corretamente (dinheiro)",
+          "28. Perde seus pertences",
+          "29. Enjoo com movimento/ao andar de carro",
+          "30. É esquecido(a)/tem memória 'fraca'"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      }
+    },
+    {
+      "field_order": 5,
+      "field_type": "grid_multiple_choice",
+      "label": "TRIAGEM DE DISLEXIA",
+      "placeholder": null,
+      "required": true,
+      "options": [],
+      "description": "Triagem para identificação de sinais de dislexia",
+      "validation": {
+        "type": "grid",
+        "required_selection": true
+      },
+      "grid_options": {
+        "rows": [
+          "1. Você confunde visualmente palavras similares, como vaca e faca?",
+          "2. Ao ler, você se perde ou confunde as linhas?",
+          "3. Você confunde nomes de objetos, como mesa e cadeira?",
+          "4. Você tem dificuldade de distinguir direita e esquerda?",
+          "5. Ler mapas ou encontrar o caminho para lugares desconhecidos é confuso?",
+          "6. Você tem que ler e reler parágrafos para compreendê-los?",
+          "7. Você se confunde quando recebe diversas instruções ao mesmo tempo?",
+          "8. Você comete erros ao enviar mensagens de texto pelo celular?",
+          "9. Você acha difícil encontrar a palavra certa para se expressar?",
+          "10. Você pensa em soluções criativas para seus problemas?",
+          "11. Qual é seu grau de dificuldade para separar sílabas ou soletrar palavras como pássaro?",
+          "12. Qual é seu grau de dificuldade para organizar seus pensamentos por escrito?",
+          "13. Qual é seu grau de dificuldade para aprender e decorar tabuadas?",
+          "14. Qual é seu grau de dificuldade para recitar o alfabeto?",
+          "15. Qual é o seu grau de dificuldade para ler em voz alta?"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      }
+    }
+  ],
+  "section_summary": {
+    "focus": "Critical assessment section containing visual processing screening (30 questions) and dyslexia screening (15 questions), plus vitamin B6 symptoms, toilet training, and screen time information",
+    "field_types_distribution": {
+      "textarea": 2,
+      "checkbox": 1,
+      "grid_multiple_choice": 2
+    },
+    "required_vs_optional": {
+      "required": 3,
+      "optional": 2
+    },
+    "categories": {
+      "vitamin_symptoms": ["Paciente apresenta sintomas de excesso de VITAMINA B6 (Assinale as opções que se identifica)"],
+      "developmental": ["DESFRALDE - Como ocorreu o desfralde? Qual era a idade do paciente?"],
+      "screen_time": ["TELAS - Média de tempo diário de televisão, celular, tablet, computador"],
+      "visual_processing": ["TRIAGEM DE SINTOMAS DE ALTERAÇÕES NO PROCESSAMENTO VISUAL (PARA PACIENTES ALFABETIZADOS)"],
+      "dyslexia_screening": ["TRIAGEM DE DISLEXIA"]
+    },
+    "clinical_importance": "This section contains two of the most important clinical assessment tools in the entire form - the 30-question visual processing screening and the 15-question dyslexia screening. These are standardized assessment tools used by professionals."
+  }
+}

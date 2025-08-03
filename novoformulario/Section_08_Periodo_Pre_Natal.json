@@ -1,0 +1,221 @@
+{
+  "section_info": {
+    "section_number": 8,
+    "total_sections": 18,
+    "title": "PERÍODO PRÉ NATAL",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "Aconteceu algum fato importante (Exemplo: acidente, desequilíbrio emocional, perda familiar, momento de extrema alegria, tristeza, dor, culpa ou medo, separação dos pais, brigas) durante os 2 primeiros meses (período embrionário) de gravidez? (o olho é uma estrutura embrionária e algum acontecimento neste período pode afetar o desenvolvimento das estruturas do olho).",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Não sei"
+      ],
+      "placeholder": "",
+      "description": "Eventos importantes durante período embrionário que podem afetar desenvolvimento ocular",
+      "category": "embryonic_period"
+    },
+    {
+      "field_number": 2,
+      "label": "Se aconteceu alguma complicação ou estresse durante a gestação antes de você nascer, descreva brevemente o que aconteceu e quando foi (quantos meses de gestação).",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Não sei"
+      ],
+      "placeholder": "",
+      "description": "Complicações ou estresse durante gestação",
+      "category": "gestational_complications"
+    },
+    {
+      "field_number": 3,
+      "label": "Algum aborto antes ou depois de você nascer ( espontâneo ou forçado), Se sim, descreva brevemente.",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Histórico de abortos na família",
+      "category": "family_reproductive_history"
+    },
+    {
+      "field_number": 4,
+      "label": "A mãe do paciente tomava anticoncepcional antes de engravidar? Se sim, por quanto tempo?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Uso de anticoncepcionais antes da gravidez",
+      "category": "preconception_factors"
+    },
+    {
+      "field_number": 5,
+      "label": "A mãe do paciente teve algum tipo de sangramento? Se sim, quando aconteceu, com quantos meses?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Sangramentos durante a gestação",
+      "category": "gestational_complications"
+    },
+    {
+      "field_number": 6,
+      "label": "Como foi a relação da mãe com o pai da criança durante a gestação. Descreva brevemente",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Relacionamento dos pais durante gestação",
+      "category": "emotional_environment"
+    },
+    {
+      "field_number": 7,
+      "label": "Mãe do paciente ou avó do paciente usa ou usava amálgama no dente? Se sim, quem?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Exposição a amálgama dental",
+      "category": "environmental_factors"
+    },
+    {
+      "field_number": 8,
+      "label": "GRAVIDEZ, NASCIMENTO E PARTO",
+      "field_type": "grid_multiple_choice",
+      "required": true,
+      "options": [],
+      "grid_options": {
+        "rows": [
+          "Alguém pensou em abortar você",
+          "Tomou ácido fólico durante a gestação?",
+          "Tomou Vitaminas durante a gestação? Quais?",
+          "Tomou medicamento durante a gestação?",
+          "Fez alguma restrição alimentar durante a gestação?",
+          "Sentiu enjoos durante a gestação? Se sim, em qual período?",
+          "Mãe teve diabetes na gravidez",
+          "Mãe pressão alta durante a gravidez",
+          "A menstruação da mãe do paciente é regular?"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      },
+      "placeholder": "",
+      "description": "Informações detalhadas sobre gravidez, nascimento e parto",
+      "category": "pregnancy_details"
+    },
+    {
+      "field_number": 9,
+      "label": "Com quanto tempo sua mãe ficou sabendo da gravidez?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Tempo de descoberta da gravidez",
+      "category": "pregnancy_details"
+    },
+    {
+      "field_number": 10,
+      "label": "Há algo que você julgue importante dizer sobre o período da gestação?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Informações adicionais sobre gestação",
+      "category": "pregnancy_details"
+    },
+    {
+      "field_number": 11,
+      "label": "Durante a gestação do paciente, a mãe estava bem emocionalmente?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Estado emocional da mãe durante gestação",
+      "category": "emotional_environment"
+    },
+    {
+      "field_number": 12,
+      "label": "O paciente foi gerado a partir de uma gravidez planejada?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Se a gravidez foi planejada",
+      "category": "pregnancy_details"
+    },
+    {
+      "field_number": 13,
+      "label": "Parto Cesária ou parto normal? Se parto normal, Usou fórceps?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Tipo de parto e uso de fórceps",
+      "category": "birth_details"
+    },
+    {
+      "field_number": 14,
+      "label": "Paciente nasceu de quantas semanas de gestação",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Semanas de gestação no nascimento",
+      "category": "birth_details"
+    },
+    {
+      "field_number": 15,
+      "label": "Geração",
+      "field_type": "grid_multiple_choice",
+      "required": true,
+      "options": [],
+      "grid_options": {
+        "rows": [
+          "É filho adotivo?",
+          "A mãe do paciente teve dificuldades para engravidar?",
+          "É filho único?",
+          "Primeiro Filho",
+          "Segundo Filho",
+          "Terceiro Filho",
+          "Quarto filho",
+          "Mãe - problemas para dormir na gravidez"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      },
+      "placeholder": "",
+      "description": "Informações sobre geração e ordem de nascimento",
+      "category": "family_structure"
+    }
+  ],
+  "field_count": 16,
+  "required_fields": 16,
+  "optional_fields": 0,
+  "field_types": {
+    "text": 5,
+    "radio": 2,
+    "grid_multiple_choice": 2
+  },
+  "categories": {
+    "embryonic_period": 1,
+    "gestational_complications": 2,
+    "family_reproductive_history": 1,
+    "preconception_factors": 1,
+    "emotional_environment": 1,
+    "environmental_factors": 1,
+    "pregnancy_details": 2,
+    "birth_details": 3,
+    "family_structure": 1
+  }
+}

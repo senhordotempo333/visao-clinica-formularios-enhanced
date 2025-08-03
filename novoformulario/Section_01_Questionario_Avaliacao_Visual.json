@@ -1,0 +1,253 @@
+{
+  "section_number": 1,
+  "section_title": "QUESTIONÁRIO PARA AVALIAÇÃO VISUAL",
+  "section_subtitle": "Dados Pessoais e Informações Básicas",
+  "form_author": "DANIELA YOSHIDA",
+  "total_sections": 18,
+  "extraction_metadata": {
+    "extraction_timestamp": "2025-08-01T09:37:04.877Z",
+    "extraction_method": "manual_parsing_edit_mode",
+    "url": "https://docs.google.com/forms/d/1Z81b9wW68vRbf4xFzTX740lyL3dRDRQPk5Ih9sFquFE/edit",
+    "total_fields": 15,
+    "required_fields": 14,
+    "optional_fields": 1
+  },
+  "section_description": "Seção inicial do questionário focada na coleta de dados pessoais básicos, informações de nascimento, contato e informações iniciais sobre uso de óculos e lentes de contato.",
+  "fields": [
+    {
+      "field_order": 1,
+      "field_type": "text",
+      "label": "NOME COMPLETO DO PACIENTE",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 2,
+        "max_length": 100
+      }
+    },
+    {
+      "field_order": 2,
+      "field_type": "textarea",
+      "label": "MOTIVO PRINCIPAL DA AVALIAÇÃO",
+      "placeholder": "Texto de resposta longa",
+      "required": false,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "max_length": 500
+      }
+    },
+    {
+      "field_order": 3,
+      "field_type": "text",
+      "label": "ESCOLARIDADE",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 1,
+        "max_length": 50
+      }
+    },
+    {
+      "field_order": 4,
+      "field_type": "text",
+      "label": "NOME DA ESCOLA OU EMPRESA QUE TRABALHA",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 2,
+        "max_length": 100
+      }
+    },
+    {
+      "field_order": 5,
+      "field_type": "text",
+      "label": "PROFISSÃO",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 2,
+        "max_length": 50
+      }
+    },
+    {
+      "field_order": 6,
+      "field_type": "textarea",
+      "label": "ENDEREÇO",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 10,
+        "max_length": 200
+      }
+    },
+    {
+      "field_order": 7,
+      "field_type": "text",
+      "label": "TELEFONE",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "pattern": "^[\\d\\s\\(\\)\\+\\-]+$",
+        "min_length": 10
+      }
+    },
+    {
+      "field_order": 8,
+      "field_type": "text",
+      "label": "IDADE",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "number",
+        "min": 0,
+        "max": 150
+      }
+    },
+    {
+      "field_order": 9,
+      "field_type": "date",
+      "label": "DATA DE NASCIMENTO",
+      "placeholder": "Data",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "date",
+        "format": "YYYY-MM-DD"
+      }
+    },
+    {
+      "field_order": 10,
+      "field_type": "text",
+      "label": "LOCAL DE NASCIMENTO",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 2,
+        "max_length": 100
+      }
+    },
+    {
+      "field_order": 11,
+      "field_type": "time",
+      "label": "HORÁRIO DE NASCIMENTO",
+      "placeholder": "Horário",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "time",
+        "format": "HH:MM"
+      }
+    },
+    {
+      "field_order": 12,
+      "field_type": "text",
+      "label": "NOME COMPLETO DA MÃE E PROFISSÃO",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 5,
+        "max_length": 150
+      }
+    },
+    {
+      "field_order": 13,
+      "field_type": "text",
+      "label": "NOME COMPLETO DO PAI E PROFISSÃO",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 5,
+        "max_length": 150
+      }
+    },
+    {
+      "field_order": 14,
+      "field_type": "radio",
+      "label": "EM RELAÇÃO AOS ÓCULOS",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "NUNCA USOU ÓCULOS",
+        "SIM, ESTÁ USANDO ATUALMENTE",
+        "JÁ PERDEU",
+        "JÁ QUEBROU",
+        "NÃO SE ADAPTOU"
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 15,
+      "field_type": "radio",
+      "label": "USA LENTES DE CONTATO?",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "NÃO",
+        "SIM"
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    }
+  ],
+  "section_summary": {
+    "focus": "Personal data collection including demographics, contact information, birth details, and basic vision-related questions about glasses and contact lens usage",
+    "field_types_distribution": {
+      "text": 9,
+      "textarea": 2,
+      "date": 1,
+      "time": 1,
+      "radio": 2
+    },
+    "required_vs_optional": {
+      "required": 14,
+      "optional": 1
+    },
+    "categories": {
+      "personal_info": ["NOME COMPLETO DO PACIENTE", "IDADE", "ESCOLARIDADE", "PROFISSÃO", "ENDEREÇO", "TELEFONE"],
+      "birth_info": ["DATA DE NASCIMENTO", "LOCAL DE NASCIMENTO", "HORÁRIO DE NASCIMENTO"],
+      "family_info": ["NOME COMPLETO DA MÃE E PROFISSÃO", "NOME COMPLETO DO PAI E PROFISSÃO"],
+      "vision_info": ["EM RELAÇÃO AOS ÓCULOS", "USA LENTES DE CONTATO?"],
+      "assessment_info": ["MOTIVO PRINCIPAL DA AVALIAÇÃO"]
+    }
+  }
+}

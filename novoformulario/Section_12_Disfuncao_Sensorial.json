@@ -1,0 +1,70 @@
+{
+  "section_info": {
+    "section_number": 12,
+    "total_sections": 18,
+    "title": "Disfunção sensorial",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "Paciente apresenta comportamentos com disfunção de processamento sensorial (ESCOLHA SIM OU NÃO):",
+      "field_type": "grid_multiple_choice",
+      "required": true,
+      "options": [],
+      "grid_options": {
+        "rows": [
+          "Baixo controle postural",
+          "Agitado, não se controla facilmente",
+          "Dificuldade de usar as 2 mãos juntas",
+          "Dificuldades (lentidão) para rolar",
+          "Explora pouco o ambiente ou objetos",
+          "Não tolera ficar de barriga para baixo",
+          "Não gosta de tomar banho",
+          "Reage de forma exagerada o tato",
+          "Não gosta de ser abraçado ou contido",
+          "Dificuldades de sucção",
+          "Agitação, hiperatividade",
+          "Muito ativo, está sempre se movendo",
+          "Dificuldade em novos ambientes",
+          "Dificuldades para dormir",
+          "Dificuldade em focar a atenção",
+          "Dificuldade em novos movimentos",
+          "Desajeitado",
+          "Não gosta de balançar, escorregar",
+          "Não gosta de escrever",
+          "Dificuldade de rastejar",
+          "Dificuldade ficar sentado",
+          "Esbarra e derruba objetos",
+          "Dificuldade em relação ao espaço",
+          "Hiperfoco",
+          "Reage de forma exagerada ao paladar",
+          "Dificuldade nas tarefas de higiene",
+          "Não gosta de cortar cabelo",
+          "Não gosta de cortar as unhas",
+          "Sensibilidade com texturas de roupas",
+          "Consegue usar a tesoura e recortar",
+          "Escreve espelhado",
+          "Consegue carimbar"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      },
+      "placeholder": "",
+      "description": "Avaliação abrangente de disfunção de processamento sensorial com 32 comportamentos específicos",
+      "category": "sensory_processing_dysfunction"
+    }
+  ],
+  "field_count": 1,
+  "required_fields": 1,
+  "optional_fields": 0,
+  "field_types": {
+    "grid_multiple_choice": 1
+  },
+  "categories": {
+    "sensory_processing_dysfunction": 1
+  }
+}

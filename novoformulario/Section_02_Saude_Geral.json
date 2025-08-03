@@ -1,0 +1,169 @@
+{
+  "section_number": 2,
+  "section_title": "Saúde geral",
+  "section_subtitle": "Informações sobre saúde sistêmica, medicamentos e histórico médico",
+  "form_author": "DANIELA YOSHIDA",
+  "total_sections": 18,
+  "extraction_metadata": {
+    "extraction_timestamp": "2025-08-01T09:38:15.000Z",
+    "extraction_method": "manual_parsing_edit_mode",
+    "url": "https://docs.google.com/forms/d/1Z81b9wW68vRbf4xFzTX740lyL3dRDRQPk5Ih9sFquFE/edit",
+    "total_fields": 10,
+    "required_fields": 10,
+    "optional_fields": 0
+  },
+  "section_description": "Seção focada na coleta de informações sobre saúde geral, doenças sistêmicas, medicamentos em uso, histórico de tratamentos médicos e acompanhamentos terapêuticos.",
+  "fields": [
+    {
+      "field_order": 1,
+      "field_type": "radio",
+      "label": "Sintomas de isquemia cerebral",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": "Os sintomas dependem do tempo em que o cérebro deixa de receber sangue e oxigênio",
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 2,
+      "field_type": "text",
+      "label": "POSSUI DIAGNÓSTICO DE ALGUMA DOENÇA SISTÊMICA? SE SIM, QUAL?",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 0,
+        "max_length": 200
+      }
+    },
+    {
+      "field_order": 3,
+      "field_type": "radio",
+      "label": "TOMA OU TOMOU ALGUM MEDICAMENTO, SUPLEMENTO OU VITAMINA DE USO CONTÍNUO TODOS OS DIAS (VÁLIDO PARA OS ÚLTIMOS 6 MESES)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 4,
+      "field_type": "text",
+      "label": "SE SIM, QUAL MEDICAMENTO, VITAMINA OU SUPLEMENTO?",
+      "placeholder": "Texto de resposta curta",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "text",
+        "min_length": 0,
+        "max_length": 300
+      }
+    },
+    {
+      "field_order": 5,
+      "field_type": "textarea",
+      "label": "Teve otite ou infeção ou internação grave? Quando foi? Como tratou? Quanto tempo usou o medicamento?",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 500
+      }
+    },
+    {
+      "field_order": 6,
+      "field_type": "textarea",
+      "label": "ÚLTIMA VEZ QUE FOI NO DENTISTA E QUAL O TRATAMENTO QUE REALIZOU",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 300
+      }
+    },
+    {
+      "field_order": 7,
+      "field_type": "textarea",
+      "label": "QUANDO PASSOU COM NEUROLOGISTA QUAL FOI O DIAGNÓSTICO",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 300
+      }
+    },
+    {
+      "field_order": 8,
+      "field_type": "textarea",
+      "label": "QUANDO PASSOU COM OFTALMOLOGISTA E QUAL FOI O DIAGNÓSTICO",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 300
+      }
+    },
+    {
+      "field_order": 9,
+      "field_type": "textarea",
+      "label": "FAZ ACOMPANHAMENTO TERAPÊUTICO COM PSICÓLOGO? SE SIM, HÁ QUANTO TEMPO.",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 300
+      }
+    }
+  ],
+  "section_summary": {
+    "focus": "General health assessment including systemic diseases, medications, medical history, and therapeutic follow-ups",
+    "field_types_distribution": {
+      "text": 2,
+      "textarea": 5,
+      "radio": 2
+    },
+    "required_vs_optional": {
+      "required": 9,
+      "optional": 0
+    },
+    "categories": {
+      "systemic_health": ["POSSUI DIAGNÓSTICO DE ALGUMA DOENÇA SISTÊMICA? SE SIM, QUAL?", "Sintomas de isquemia cerebral"],
+      "medications": ["TOMA OU TOMOU ALGUM MEDICAMENTO, SUPLEMENTO OU VITAMINA DE USO CONTÍNUO TODOS OS DIAS (VÁLIDO PARA OS ÚLTIMOS 6 MESES)", "SE SIM, QUAL MEDICAMENTO, VITAMINA OU SUPLEMENTO?"],
+      "medical_history": ["Teve otite ou infeção ou internação grave? Quando foi? Como tratou? Quanto tempo usou o medicamento?", "ÚLTIMA VEZ QUE FOI NO DENTISTA E QUAL O TRATAMENTO QUE REALIZOU"],
+      "specialist_consultations": ["QUANDO PASSOU COM NEUROLOGISTA QUAL FOI O DIAGNÓSTICO", "QUANDO PASSOU COM OFTALMOLOGISTA E QUAL FOI O DIAGNÓSTICO"],
+      "therapeutic_follow_up": ["FAZ ACOMPANHAMENTO TERAPÊUTICO COM PSICÓLOGO? SE SIM, HÁ QUANTO TEMPO."]
+    }
+  }
+}

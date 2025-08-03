@@ -1,0 +1,92 @@
+{
+  "section_info": {
+    "section_number": 7,
+    "total_sections": 18,
+    "title": "ANTECEDENTES FAMILIARES",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "ALGUÉM NA FAMÍLIA PERDEU A VISÃO, GLAUCOMA, CATARATA, DMRI (Degeneração Macular Relacionada à Idade)",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Histórico familiar de problemas visuais graves",
+      "category": "family_vision_history"
+    },
+    {
+      "field_number": 2,
+      "label": "FAMILIARES COM ALGUMA DOENÇA PRÉVIA",
+      "field_type": "grid_multiple_choice",
+      "required": true,
+      "options": [],
+      "grid_options": {
+        "rows": [
+          "MÃE",
+          "PAI", 
+          "AVÓS",
+          "TIA",
+          "IRMÃOS",
+          "OUTRAS"
+        ],
+        "columns": [
+          "CATARATA",
+          "DMRI",
+          "GLAUCOMA",
+          "DIABETES",
+          "HAS",
+          "NENHUMA",
+          "OUTRAS"
+        ]
+      },
+      "placeholder": "",
+      "description": "Marque as doenças que cada familiar possui ou possuía",
+      "category": "family_medical_history"
+    },
+    {
+      "field_number": 3,
+      "label": "ALGUÉM NA FAMILIA COM PROBLEMA NO FÍGADO?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Não sei"
+      ],
+      "placeholder": "",
+      "description": "Histórico familiar de problemas hepáticos",
+      "category": "family_medical_history"
+    },
+    {
+      "field_number": 4,
+      "label": "ALGUÉM NA FAMILIA COM CÂNCER",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Não sei"
+      ],
+      "placeholder": "",
+      "description": "Histórico familiar de câncer",
+      "category": "family_medical_history"
+    }
+  ],
+  "field_count": 4,
+  "required_fields": 4,
+  "optional_fields": 0,
+  "field_types": {
+    "radio": 3,
+    "grid_multiple_choice": 1
+  },
+  "categories": {
+    "family_vision_history": 1,
+    "family_medical_history": 3
+  }
+}

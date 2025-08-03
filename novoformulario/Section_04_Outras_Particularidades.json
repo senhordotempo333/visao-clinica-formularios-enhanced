@@ -1,0 +1,223 @@
+{
+  "section_number": 4,
+  "section_title": "OUTRAS PARTICULARIDADES",
+  "section_subtitle": "Filtros de luz, COVID, vacinas e problemas de saúde recentes",
+  "form_author": "DANIELA YOSHIDA",
+  "total_sections": 18,
+  "extraction_metadata": {
+    "extraction_timestamp": "2025-08-01T09:41:00.000Z",
+    "extraction_method": "manual_parsing_edit_mode",
+    "url": "https://docs.google.com/forms/d/1Z81b9wW68vRbf4xFzTX740lyL3dRDRQPk5Ih9sFquFE/edit",
+    "total_fields": 11,
+    "required_fields": 11,
+    "optional_fields": 0
+  },
+  "section_description": "Seção focada em particularidades específicas como uso de filtros de luz azul, multifocais, histórico de COVID-19, vacinação e problemas de saúde recentes nos últimos 6 meses.",
+  "fields": [
+    {
+      "field_order": 1,
+      "field_type": "radio",
+      "label": "JA USOU FILTRO DE LUZ AZUL NOS ÓCULOS",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 2,
+      "field_type": "radio",
+      "label": "USA MULTIFOCAL (GERALMENTE APÓS 40 ANOS)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 3,
+      "field_type": "radio",
+      "label": "TEVE COVID",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "NÃO SEI",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 4,
+      "field_type": "radio",
+      "label": "SE SIM, SEUS SINTOMAS VISUAIS PIORARAM APÓS A COVID",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "NÃO SE APLICA",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 5,
+      "field_type": "radio",
+      "label": "TOMOU TODAS AS VACINAS PARA COVID",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "PARCIALMENTE",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 6,
+      "field_type": "textarea",
+      "label": "VACINAS EM GERAL - Tomou todas as vacinas obrigatórias em dia? Tomou a vacina tríplice? Começou a notar algo diferente após alguma vacina?",
+      "placeholder": "Texto de resposta longa",
+      "required": true,
+      "options": [],
+      "description": null,
+      "validation": {
+        "type": "textarea",
+        "min_length": 0,
+        "max_length": 500
+      }
+    },
+    {
+      "field_order": 7,
+      "field_type": "radio",
+      "label": "GRIPE COM FREBRE E DOR NO CORPO (ULTIMOS 6 MESES)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 8,
+      "field_type": "radio",
+      "label": "CONJUTIVITE (ULTIMOS 6 MESES)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 9,
+      "field_type": "radio",
+      "label": "TERÇOL (ULTIMOS 6 MESES)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 10,
+      "field_type": "radio",
+      "label": "CIRURGIA NO OLHO (ULTIMOS 6 MESES)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    },
+    {
+      "field_order": 11,
+      "field_type": "radio",
+      "label": "JÁ OPEROU PARA CORRIGIR O GRAU (LASIK OU OUTRA)",
+      "placeholder": null,
+      "required": true,
+      "options": [
+        "SIM",
+        "NÃO",
+        "Outros..."
+      ],
+      "description": null,
+      "validation": {
+        "type": "radio",
+        "required_selection": true
+      }
+    }
+  ],
+  "section_summary": {
+    "focus": "Specific particularities including blue light filters, multifocal lenses, COVID-19 history, vaccination status, and recent health problems in the last 6 months",
+    "field_types_distribution": {
+      "textarea": 1,
+      "radio": 10
+    },
+    "required_vs_optional": {
+      "required": 11,
+      "optional": 0
+    },
+    "categories": {
+      "vision_aids": ["JA USOU FILTRO DE LUZ AZUL NOS ÓCULOS", "USA MULTIFOCAL (GERALMENTE APÓS 40 ANOS)"],
+      "covid_related": ["TEVE COVID", "SE SIM, SEUS SINTOMAS VISUAIS PIORARAM APÓS A COVID", "TOMOU TODAS AS VACINAS PARA COVID"],
+      "vaccination": ["VACINAS EM GERAL - Tomou todas as vacinas obrigatórias em dia? Tomou a vacina tríplice? Começou a notar algo diferente após alguma vacina?"],
+      "recent_health_issues": ["GRIPE COM FREBRE E DOR NO CORPO (ULTIMOS 6 MESES)", "CONJUTIVITE (ULTIMOS 6 MESES)", "TERÇOL (ULTIMOS 6 MESES)", "CIRURGIA NO OLHO (ULTIMOS 6 MESES)"],
+      "eye_surgery": ["JÁ OPEROU PARA CORRIGIR O GRAU (LASIK OU OUTRA)"]
+    }
+  }
+}

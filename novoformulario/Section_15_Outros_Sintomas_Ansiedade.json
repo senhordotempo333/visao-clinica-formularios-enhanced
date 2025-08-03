@@ -1,0 +1,71 @@
+{
+  "section_info": {
+    "section_number": 15,
+    "total_sections": 18,
+    "title": "OUTROS SINTOMAS PARA ANSIEDADE",
+    "subtitle": "",
+    "description": "Avaliação de sintomas relacionados à ansiedade e estresse"
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "Paciente apresenta:",
+      "field_type": "grid_multiple_choice",
+      "required": true,
+      "options": [],
+      "grid_options": {
+        "rows": [
+          "Tensão muscular",
+          "Alterações no apetite",
+          "Dificuldade em tomar decisões",
+          "Dificuldade em dizer não",
+          "Sentimento constante de culpa",
+          "Dificuldade de tirar um tempo para si",
+          "Sentimento de pressão constante",
+          "Necessidade de realizar com perfeição todas as tarefas",
+          "Dificuldade em delegar",
+          "Sintomas físicos de estresse como fadiga, dores de cabeça ou problemas digestivos",
+          "Sensação de estar sobrecarregada e cansada",
+          "Falta de prazer em realizar atividades que antes lhe davam prazer",
+          "Sensação de estar correndo contra o relógio sempre",
+          "Sensação de insegurança em relação às próprias habilidades",
+          "Sensação de baixa auto-estima",
+          "Sensação de falta de propósito",
+          "Sensação de estar presa em um rotina frenética",
+          "Sensação de falta de propósito e significado do que está realizando hoje em sua vida"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      },
+      "placeholder": "",
+      "description": "Avaliação abrangente de sintomas de ansiedade e estresse com 18 indicadores específicos",
+      "category": "anxiety_assessment",
+      "clinical_scoring": {
+        "scoring_method": "sum_positive",
+        "max_score": 18,
+        "risk_thresholds": {
+          "low": {"min": 0, "max": 4},
+          "moderate": {"min": 5, "max": 10},
+          "high": {"min": 11, "max": 18}
+        }
+      }
+    }
+  ],
+  "field_count": 1,
+  "required_fields": 1,
+  "optional_fields": 0,
+  "field_types": {
+    "grid_multiple_choice": 1
+  },
+  "categories": {
+    "anxiety_assessment": 1
+  },
+  "clinical_assessment": {
+    "assessment_type": "anxiety_screening",
+    "total_questions": 18,
+    "scoring_system": "binary_yes_no",
+    "clinical_significance": "Triagem para identificação de sintomas de ansiedade e estresse"
+  }
+}

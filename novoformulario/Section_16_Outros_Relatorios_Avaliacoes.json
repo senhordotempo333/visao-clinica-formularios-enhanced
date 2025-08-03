@@ -1,0 +1,48 @@
+{
+  "section_info": {
+    "section_number": 16,
+    "total_sections": 18,
+    "title": "OUTROS RELATÓRIOS E AVALIAÇÕES",
+    "subtitle": "",
+    "description": "Upload de relatórios e informações adicionais"
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "ANEXAR OS RELATÓRIOS IMPORTANTES DE PROFISSIONAIS QUE JÁ AVALIARAM O PACIENTE. PODE TRAZER TAMBÉM NO DIA DA AVALIAÇÃO OPTOMÉTRICA",
+      "field_type": "file_upload",
+      "required": true,
+      "options": [],
+      "file_upload_settings": {
+        "max_files": 10,
+        "max_file_size": "1 GB",
+        "total_size_limit": "1 GB",
+        "allowed_file_types": "all"
+      },
+      "placeholder": "",
+      "description": "Upload de relatórios médicos, psicológicos, neurológicos ou de outros profissionais que já avaliaram o paciente",
+      "category": "medical_reports"
+    },
+    {
+      "field_number": 2,
+      "label": "OBRIGADA! Há algo que queira acrescentar ?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Informações adicionais que o paciente ou responsável gostaria de acrescentar",
+      "category": "additional_information"
+    }
+  ],
+  "field_count": 2,
+  "required_fields": 2,
+  "optional_fields": 0,
+  "field_types": {
+    "file_upload": 1,
+    "textarea": 1
+  },
+  "categories": {
+    "medical_reports": 1,
+    "additional_information": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "section_info": {
+    "section_number": 14,
+    "total_sections": 18,
+    "title": "DPAC",
+    "subtitle": "",
+    "description": "Triagem para Distúrbio do Processamento Auditivo Central"
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "TRIAGEM - DPAC",
+      "field_type": "grid_multiple_choice",
+      "required": true,
+      "options": [],
+      "grid_options": {
+        "rows": [
+          "Dificuldade de memorização em atividades diárias",
+          "Dificuldades acadêmicas para ler e escrever",
+          "Fadiga atencional em aulas ou palestras",
+          "Troca de letras na fala ou escrita",
+          "Demora em compreender o que foi dito",
+          "Dificuldades em compreender informações em ambientes ruidosos",
+          "Desatenção e distração",
+          "Solicita repetição constante da informação",
+          "Agitação",
+          "Dificuldade para entender conceitos abstratos ou duplo sentido",
+          "Dificuldade para executar tarefas que lhe foram solicitadas"
+        ],
+        "columns": [
+          "NÃO",
+          "SIM"
+        ]
+      },
+      "placeholder": "",
+      "description": "Triagem para Distúrbio do Processamento Auditivo Central (DPAC) com 11 sintomas específicos",
+      "category": "auditory_processing_assessment",
+      "clinical_scoring": {
+        "scoring_method": "sum_positive",
+        "max_score": 11,
+        "risk_thresholds": {
+          "low": {"min": 0, "max": 2},
+          "moderate": {"min": 3, "max": 6},
+          "high": {"min": 7, "max": 11}
+        }
+      }
+    }
+  ],
+  "field_count": 1,
+  "required_fields": 1,
+  "optional_fields": 0,
+  "field_types": {
+    "grid_multiple_choice": 1
+  },
+  "categories": {
+    "auditory_processing_assessment": 1
+  },
+  "clinical_assessment": {
+    "assessment_type": "dpac_screening",
+    "total_questions": 11,
+    "scoring_system": "binary_yes_no",
+    "clinical_significance": "Triagem para identificação de possível Distúrbio do Processamento Auditivo Central"
+  }
+}

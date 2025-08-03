@@ -1,0 +1,318 @@
+{
+  "section_info": {
+    "section_number": 9,
+    "total_sections": 18,
+    "title": "ALIMENTAÇÃO",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "ALIMENTAÇÃO - Recusa algum alimento que não come de jeito nenhum?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Alimentos que o paciente recusa completamente",
+      "category": "food_preferences"
+    },
+    {
+      "field_number": 2,
+      "label": "Come comida pastosa, tipo purê?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Consumo de alimentos pastosos",
+      "category": "food_texture"
+    },
+    {
+      "field_number": 3,
+      "label": "Costuma consumir LEITE com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente", 
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de leite",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 4,
+      "label": "Costuma consumir CAFÉ com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente", 
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de café",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 5,
+      "label": "Costuma consumir AÇUCAR com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente", 
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de açúcar",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 6,
+      "label": "Costuma consumir ALIMENTOS COM FARINHA DE TRIGO com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de alimentos com farinha de trigo",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 7,
+      "label": "Costuma consumir CARNE VERMELHA com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de carne vermelha",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 8,
+      "label": "Costuma consumir PEIXE com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de peixe",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 9,
+      "label": "Costuma consumir FRANGO com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de frango",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 10,
+      "label": "Costuma consumir CARNE DE PORCO com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de carne de porco",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 11,
+      "label": "Costuma consumir OVOS com qual frequência",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Diariamente",
+        "Semanalmente",
+        "Mensalmente",
+        "Raramente",
+        "Nunca"
+      ],
+      "placeholder": "",
+      "description": "Frequência de consumo de ovos",
+      "category": "food_frequency"
+    },
+    {
+      "field_number": 12,
+      "label": "Recusa algum alimento que não come de jeito nenhum?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Alimentos que recusa completamente",
+      "category": "food_preferences"
+    },
+    {
+      "field_number": 13,
+      "label": "Come comida pastosa, purê?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Às vezes"
+      ],
+      "placeholder": "",
+      "description": "Consumo de alimentos pastosos",
+      "category": "food_texture"
+    },
+    {
+      "field_number": 14,
+      "label": "Selecione todos os alimentos e bebidas que ingere frequentemente",
+      "field_type": "checkbox",
+      "required": true,
+      "options": [
+        "Água",
+        "Sucos naturais",
+        "Refrigerantes",
+        "Café",
+        "Chá",
+        "Leite",
+        "Frutas",
+        "Verduras",
+        "Legumes",
+        "Carnes",
+        "Peixes",
+        "Ovos",
+        "Cereais",
+        "Pães",
+        "Massas",
+        "Doces",
+        "Salgados",
+        "Frituras"
+      ],
+      "placeholder": "",
+      "description": "Alimentos e bebidas consumidos frequentemente",
+      "category": "nutrition_assessment"
+    },
+    {
+      "field_number": 15,
+      "label": "CONSOME ALIMENTOS COM VITAMINA B9 (folato) - baixa de B9 e excesso de B6",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não",
+        "Não sei"
+      ],
+      "placeholder": "",
+      "description": "Consumo de alimentos ricos em vitamina B9",
+      "category": "nutrition_assessment"
+    },
+    {
+      "field_number": 16,
+      "label": "TIPO YIN (selecione todas as opções que se identifica)",
+      "field_type": "checkbox",
+      "required": true,
+      "options": [
+        "Prefere alimentos frios",
+        "Sente muito calor",
+        "Transpira facilmente",
+        "Prefere bebidas geladas",
+        "Tem sede frequente",
+        "Prefere ambientes frescos",
+        "Tem energia baixa",
+        "Prefere descansar"
+      ],
+      "placeholder": "",
+      "description": "Características do tipo constitucional Yin",
+      "category": "constitutional_type"
+    },
+    {
+      "field_number": 17,
+      "label": "Sintomas relacionados a Reflexos Primitivos não integrados (selecione todas as opções que se identifica)",
+      "field_type": "checkbox",
+      "required": true,
+      "options": [
+        "Dificuldade de coordenação",
+        "Problemas de equilíbrio",
+        "Dificuldade de concentração",
+        "Hipersensibilidade sensorial",
+        "Dificuldades de aprendizagem",
+        "Problemas de comportamento",
+        "Dificuldades motoras finas",
+        "Problemas de integração bilateral"
+      ],
+      "placeholder": "",
+      "description": "Sintomas relacionados a reflexos primitivos não integrados",
+      "category": "neurological_assessment"
+    },
+    {
+      "field_number": 18,
+      "label": "Tipo yang (selecione todas as opções que se identifica)",
+      "field_type": "checkbox",
+      "required": true,
+      "options": [
+        "Prefere alimentos quentes",
+        "Sente muito frio",
+        "Transpira pouco",
+        "Prefere bebidas quentes",
+        "Tem pouca sede",
+        "Prefere ambientes aquecidos",
+        "Tem energia alta",
+        "Prefere atividade"
+      ],
+      "placeholder": "",
+      "description": "Características do tipo constitucional Yang",
+      "category": "constitutional_type"
+    }
+  ],
+  "field_count": 18,
+  "required_fields": 18,
+  "optional_fields": 0,
+  "field_types": {
+    "textarea": 2,
+    "radio": 10,
+    "text": 1,
+    "checkbox": 5
+  },
+  "categories": {
+    "food_preferences": 2,
+    "food_texture": 1,
+    "food_frequency": 9,
+    "nutrition_assessment": 3,
+    "constitutional_type": 3
+  }
+}

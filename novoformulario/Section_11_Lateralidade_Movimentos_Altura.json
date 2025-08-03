@@ -1,0 +1,51 @@
+{
+  "section_info": {
+    "section_number": 11,
+    "total_sections": 18,
+    "title": "LATERALIDADE, MOVIMENTOS E ALTURA",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "DOMINÂNCIA E LATERALIDADE: (escrever esquerda ou direita) 1. Mão que o paciente escreve 2. Mão que o paciente escova os dentes 3. Mão que o paciente costuma pegar um objeto 4. Chuta a bola com a perna. Qual?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Avaliação completa de dominância e lateralidade para mãos e pernas",
+      "category": "laterality_assessment"
+    },
+    {
+      "field_number": 2,
+      "label": "Paciente apresenta LATERALIDADE CRUZADA? Por exemplo: Chuta bola e come com a mão direita (ambidestra)",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Avaliação de lateralidade cruzada ou ambidestria",
+      "category": "laterality_assessment"
+    },
+    {
+      "field_number": 3,
+      "label": "AVIÃO - Paciente já andou de avião alguma vez? se sim, qual idade tinha quando andou pela primeira vez? Sentiu-se mal antes de andar de avião? Sentiu-se mal após andar de avião? O que sentiu?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Histórico de viagens de avião e possíveis sintomas relacionados à pressão/altitude",
+      "category": "altitude_sensitivity"
+    }
+  ],
+  "field_count": 3,
+  "required_fields": 3,
+  "optional_fields": 0,
+  "field_types": {
+    "textarea": 3
+  },
+  "categories": {
+    "laterality_assessment": 2,
+    "altitude_sensitivity": 1
+  }
+}

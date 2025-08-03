@@ -1,0 +1,187 @@
+{
+  "section_info": {
+    "section_number": 10,
+    "total_sections": 18,
+    "title": "HOBBIES",
+    "subtitle": "",
+    "description": ""
+  },
+  "fields": [
+    {
+      "field_number": 1,
+      "label": "Qual a cor que o paciente mais gosta?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Cor preferida do paciente",
+      "category": "preferences"
+    },
+    {
+      "field_number": 2,
+      "label": "O que o paciente adora fazer no tempo livre?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Atividades preferidas no tempo livre",
+      "category": "leisure_activities"
+    },
+    {
+      "field_number": 3,
+      "label": "Pratica alguma atividade física?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Atividades físicas praticadas",
+      "category": "physical_activities"
+    },
+    {
+      "field_number": 4,
+      "label": "Gosta de estar em contato com a natureza?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Afinidade com a natureza",
+      "category": "nature_connection"
+    },
+    {
+      "field_number": 5,
+      "label": "se sim, o que gosta de fazer ?",
+      "field_type": "text",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Atividades na natureza que gosta de fazer",
+      "category": "nature_connection"
+    },
+    {
+      "field_number": 6,
+      "label": "Gosta de mar e/ ou piscina? qual prefere?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Mar",
+        "Piscina",
+        "Ambos",
+        "Nenhum"
+      ],
+      "placeholder": "",
+      "description": "Preferência entre mar e piscina",
+      "category": "water_activities"
+    },
+    {
+      "field_number": 7,
+      "label": "Fica descalço e anda na terra?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Hábito de andar descalço na terra",
+      "category": "nature_connection"
+    },
+    {
+      "field_number": 8,
+      "label": "Com que frequência fica exposto em ambientes ao ar livre? quais atividades costuma fazer ao ar livre?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Frequência e atividades ao ar livre",
+      "category": "outdoor_activities"
+    },
+    {
+      "field_number": 9,
+      "label": "como o paciente costuma passar o tempo no final de semana ?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Atividades de final de semana",
+      "category": "leisure_activities"
+    },
+    {
+      "field_number": 10,
+      "label": "Mãe, pai ou algum familiar excessivamente preocupada (o) com o paciente?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Preocupação excessiva de familiares",
+      "category": "family_dynamics"
+    },
+    {
+      "field_number": 11,
+      "label": "Paciente gosta de desenhar?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Interesse em desenhar",
+      "category": "artistic_activities"
+    },
+    {
+      "field_number": 12,
+      "label": "Gosta de cantar?",
+      "field_type": "radio",
+      "required": true,
+      "options": [
+        "Sim",
+        "Não"
+      ],
+      "placeholder": "",
+      "description": "Interesse em cantar",
+      "category": "artistic_activities"
+    },
+    {
+      "field_number": 13,
+      "label": "Paciente já se perdeu dos pais ou responsáveis alguma vez? Sim ou não , quando foi? Comente.",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Histórico de se perder dos responsáveis",
+      "category": "behavioral_history"
+    },
+    {
+      "field_number": 14,
+      "label": "Paciente foi esquecido na escola alguma vez?Sim ou não , quando foi?",
+      "field_type": "textarea",
+      "required": true,
+      "options": [],
+      "placeholder": "",
+      "description": "Histórico de ser esquecido na escola",
+      "category": "behavioral_history"
+    }
+  ],
+  "field_count": 14,
+  "required_fields": 14,
+  "optional_fields": 0,
+  "field_types": {
+    "textarea": 8,
+    "radio": 5,
+    "text": 1
+  },
+  "categories": {
+    "preferences": 1,
+    "leisure_activities": 2,
+    "physical_activities": 1,
+    "nature_connection": 3,
+    "water_activities": 1,
+    "outdoor_activities": 1,
+    "family_dynamics": 1,
+    "artistic_activities": 2,
+    "behavioral_history": 2
+  }
+}
