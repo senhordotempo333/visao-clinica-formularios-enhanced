@@ -1,6 +1,8 @@
 
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
+import { TimeField } from "./ui/time-field";
+import { GridMultipleChoice } from "./ui/grid-multiple-choice";
 
 interface FormField {
   field_order: number;
@@ -9,6 +11,9 @@ interface FormField {
   required?: boolean;
   placeholder?: string;
   options?: any; // JSON field containing options for radio/select/checkbox
+  validation?: any; // JSON field containing validation rules
+  grid_options?: any; // JSON field containing grid configuration
+  description?: string; // Field description for clinical context
 }
 
 interface PageData {
@@ -286,6 +291,48 @@ export const FormPage = ({ pageData, formData, onDataChange, isCompleted }: Form
                 </label>
               ))}
             </div>
+          </motion.div>
+        );
+
+      case 'time':
+        return (
+          <motion.div
+            key={field.field_order}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: field.field_order * 0.1 }}
+          >
+            <TimeField
+              label={field.label}
+              value={value}
+              onChange={(newValue) => handleFieldChange(field.field_order, newValue)}
+              required={field.required}
+              placeholder={field.placeholder}
+            />
+          </motion.div>
+        );
+
+      case 'grid_multiple_choice':
+        const gridOptions = field.grid_options || {};
+        const rows = gridOptions.rows || [];
+        const columns = gridOptions.columns || [];
+
+        return (
+          <motion.div
+            key={field.field_order}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: field.field_order * 0.1 }}
+          >
+            <GridMultipleChoice
+              label={field.label}
+              rows={rows}
+              columns={columns}
+              value={value || {}}
+              onChange={(newValue) => handleFieldChange(field.field_order, newValue)}
+              required={field.required}
+              description={field.description}
+            />
           </motion.div>
         );
 
